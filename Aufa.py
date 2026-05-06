@@ -25,5 +25,4 @@ expr = (variabel + second) * (variabel + third)
 print("expanded algebra:", expand(expr))
 print("numeric result:", expr.subs(variabel, second))
 result = f"({letter} + {second})({letter} + {third})"
-print 
-ppppp
+print (" result :", result)
